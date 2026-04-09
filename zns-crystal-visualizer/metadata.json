@@ -1,0 +1,5 @@
+{
+  "name": "ZnS Crystal Visualizer",
+  "description": "An interactive 3D visualization of the Zinc Sulfide (Zincblende) cubic crystal structure using Three.js and Angular.",
+  "requestFramePermissions": []
+}
